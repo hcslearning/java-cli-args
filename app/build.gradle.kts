@@ -14,6 +14,7 @@ repositories {
 
 dependencies {
     implementation(libs.apache.commons.cli)
+    implementation(libs.jcommander)
 }
 
 // Apply a specific Java toolchain to ease working on different environments.

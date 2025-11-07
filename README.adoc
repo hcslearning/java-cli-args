@@ -1,5 +1,18 @@
 = README
 
+== TODO
+
+* Usar patrón Strategy
+* Documentar README
+
+== Estrategias
+
+* Args
+* System Properties
+* Variables de Entorno
+* Apache Commons CLI
+* JCommander
+
 == Ejecución
 
 [source, bash]

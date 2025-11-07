@@ -2,6 +2,8 @@
 
 [versions]
 apache-commons-cli = "1.10.0"
+jcommander = "3.0"
 
 [libraries]
 apache-commons-cli = {module = "commons-cli:commons-cli", version.ref = "apache-commons-cli"}
+jcommander = {module = "org.jcommander:jcommander", version.ref = "jcommander"}
