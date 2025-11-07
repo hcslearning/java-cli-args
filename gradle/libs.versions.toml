@@ -1,0 +1,7 @@
+# https://docs.gradle.org/current/userguide/platforms.html#sub::toml-dependencies-format
+
+[versions]
+apache-commons-cli = "1.10.0"
+
+[libraries]
+apache-commons-cli = {module = "commons-cli:commons-cli", version.ref = "apache-commons-cli"}

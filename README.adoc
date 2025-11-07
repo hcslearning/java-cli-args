@@ -1,0 +1,12 @@
+= README
+
+== Ejecución
+
+[source, bash]
+----
+$ ./gradlew run --args='-a uno -b dos -c "tres abc"'
+Calculating task graph as no cached configuration is available for tasks: run --args=-a uno -b dos -c "tres abc"
+
+> Task :app:run
+[-a, uno, -b, dos, -c, tres abc]
+----
